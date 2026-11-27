@@ -1,0 +1,7 @@
+/.lake
+/scratch
+lake_setup.log
+__pycache__/
+sunfam_done.txt
+sunfam_hits.txt
+sunfam_run.*
